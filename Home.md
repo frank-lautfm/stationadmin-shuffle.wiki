@@ -2,13 +2,13 @@
 
 | Name  | Version |
 | ----- | --------|
-| Station Admin - Shuffle | 4.1.1 |
+| Station Admin - Shuffle | 4.2.0 |
 | Station Admin - Shuffle (vorherige Version) | 3.0.12 |
 | Station Admin - Shuffle (Beta) | 4.2.0 |
 
 # Änderungen
 
-4.2.0 (Beta)
+4.2.0
 * Unterstützung für alle 3 laut.fm-News-Tracks (Nachrichten & Wetter, Nachrichten, Wetter)
 * Erweiterte Erkennung von News/Jingle-Pattern am Playlistanfang - z. B. Jingle - Nachrichten - Jingle - Wetter etc
 
