@@ -2,11 +2,14 @@
 
 | Name  | Version |
 | ----- | --------|
-| Station Admin - Shuffle | 4.2.1 |
+| Station Admin - Shuffle | 4.2.2 |
 | Station Admin - Shuffle (vorherige Version) | 3.0.12 |
-| Station Admin - Shuffle (Beta) | 4.2.1 |
+| Station Admin - Shuffle (Beta) | 4.2.2 |
 
 # Änderungen
+
+4.2.2
+* Fix: News-Tracks können wieder in Programmelementen verwendet werden
 
 4.2.1
 * Fix: Nachrichten dürfen auch bei laufenden Playlists nicht mehrfach eingefügt werden. 
