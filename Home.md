@@ -2,7 +2,7 @@
 
 | Name  | Version |
 | ----- | --------|
-| Station Admin - Shuffle | 4.2.2 |
+| Station Admin - Shuffle | 4.3.0 |
 | Station Admin - Shuffle (vorherige Version) | 3.0.12 |
 | Station Admin - Shuffle (Beta) | 4.3.0 |
 
