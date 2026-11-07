@@ -4,9 +4,12 @@
 | ----- | --------|
 | Station Admin - Shuffle | 4.4.0 |
 | Station Admin - Shuffle (vorherige Version) | 3.0.12 |
-| Station Admin - Shuffle (Beta) | 4.4.0 |
+| Station Admin - Shuffle (Beta) | 4.5.0 |
 
 # Änderungen
+
+4.5.0
+* Datumstags können deutsche Feiertage referenzieren (z. B. "@Ostern -7 +3")
 
 4.4.0
 * Wochentage können als Datumstags verwendet werden, z. B. @Montag, @Dienstag etc
